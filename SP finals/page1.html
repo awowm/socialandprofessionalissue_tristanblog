@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="../CSS/pg1.CSS" />
+  <title>The Cybersecurity Skills Gap — Student Blog</title>
+  <meta name="description" content="Student blog project: The Cybersecurity Skills Gap. Home, Student Profile, Login form. Built with HTML/CSS/vanilla JS.">
+  
+</head>
+<body>
+  <div class="floaters" aria-hidden="true">
+    <div class="floater" style="left:12%;animation-duration:10s;top:-5%"></div>
+    <div class="floater" style="left:40%;animation-duration:14s;top:-10%"></div>
+    <div class="floater" style="left:75%;animation-duration:11s;top:-8%"></div>
+  </div>
+
+  <header class="card">
+    <div class="brand">
+      <div class="logo">Tren</div>
+      <div>
+        <div style="font-weight:700">CyberGrad Blog</div>
+        <div class="muted" style="font-size:.85rem">Exploring the Cybersecurity Skills Gap</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#home" data-link class="active">Home</a>
+      <a href="#profile" data-link>Student Profile</a>
+      <a href="#login" data-link>Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME VIEW -->
+    <section id="home" class="view">
+      <div class="card hero">
+        <div class="grid">
+          <div>
+            <div class="tag">Topic</div>
+            <h1>The Cybersecurity Skills Gap: Examining demand and impact</h1>
+            <p class="muted">Why businesses and national security are vulnerable when skilled professionals are scarce.</p>
+
+            <h3>Discussion</h3>
+            <p>
+              As organizations increase their digital footprint, the demand for trained cybersecurity professionals grows faster than the available workforce. This mismatch creates risk — longer incident response times, poor security hygiene, and greater exposure to nation-state and criminal actors. The blog below collects research, multimedia, and insights to help explain the problem and suggest practical steps.
+            </p>
+
+            <h3>Key insights</h3>
+            <ul class="muted">
+              <li>Global workforce estimates show a multi-million-person gap between available professionals and demand.</li>
+              <li>Top in-demand skills: cloud security, application security, AI/ML security, incident response and secure architecture.</li>
+              <li>Impacts: slowed breach detection, higher breach costs, and increased national security vulnerability.</li>
+            </ul>
+
+            <h3>Multimedia</h3>
+            <img class="responsive" alt="cybersecurity team at work" src="../VID-PIC/identety.jpg" />
+            <img class="responsive" alt="cybersecurity team brainstorming" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=000" />
+            <div class="video card">
+              <div class="muted">Featured video</div>
+              <!-- example embed (replace with a real video URL when deploying) -->
+              <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/h1u-Inoh96Y?si=0dyuuvTN1Pgo-pvn&amp;start=10" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <div class="podcast card">
+              <div class="muted">Podcast excerpt</div>
+              <!-- sample public-domain audio; replace with real podcast when available -->
+              <audio controls preload="none">
+                <source src="https://file-examples.com/wp-content/uploads/2017/11/file_example_MP3_700KB.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+              </audio>
+            </div>
+
+            <div class="ref-list">
+              <h4>References (short)</h4>
+              <ol class="refs">
+                <li>ISC2 Cybersecurity Workforce Study — global workforce & gap estimates.</li>
+                <li>World Economic Forum & BCG reports on workforce shortages and skills in demand.</li>
+                <li>NSF & CyberSeek / national analyses on job openings and supply.</li>
+                <li>Youtube - Absolute security.</li>
+              </ol>
+            </div>
+
+          </div>
+
+          <aside>
+            <div class="card">
+              <h4>Quick facts</h4>
+              <p class="muted">Use this sidebar to highlight important stats, definitions and calls to action.</p>
+              <pre>• Workforce (2023): ~5.5M professionals
+• Global gap: multi-million roles
+• In-demand: Cloud, AI, IR, AppSec</pre>
+              <a class="small" href="#profile">See student perspective →</a>
+            </div>
+
+            <div class="card" style="margin-top:1rem">
+              <h4>Suggested actions for organizations</h4>
+              <ul class="muted">
+                <li>Invest in targeted training and apprenticeships.</li>
+                <li>Broaden hiring criteria — skills over degree sometimes.</li>
+                <li>Build rotational programs to upskill engineers.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+   <!-- PROFILE / CONTACT VIEW -->
+<section id="profile" class="view hidden">
+  <div class="card">
+    <div class="profile">
+      <div class="avatar">
+        <img class="avatar" src="../VID-PIC/Screenshot 2025-10-28 162816.png" alt="profile">
+      </div>
+      <div>
+        <h2 id="student-name">Tristan Galutan</h2>
+        <div class="muted">BS Information Technology — 1st Year</div>
+        <p style="margin-top:.6rem"><em>"I dont steal data — I expose the illusion of security they hide behind."</em></p>
+      </div>
+    </div>
+
+    <h3 style="margin-top:1.5rem">Contact Me</h3>
+    <p class="muted">Have questions or feedback about my blog? Send me a message below.</p>
+
+    <form id="contactForm" autocomplete="off" style="margin-top:1rem">
+      <div class="form-row">
+        <label for="contactName">Full Name</label>
+        <input id="contactName" type="text" required placeholder="Your full name">
+      </div>
+      <div class="form-row">
+        <label for="contactEmail">Email</label>
+        <input id="contactEmail" type="email" required placeholder="you@gmail.com">
+      </div>
+      <div class="form-row">
+        <label for="contactMsg">Message</label>
+        <textarea id="contactMsg" rows="5" required placeholder="Write your message here..."></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+      <div id="contactMsgStatus" class="small muted" style="margin-top:.5rem"></div>
+    </form>
+  </div>
+</section>
+
+<!-- LOGIN VIEW -->
+<section id="login" class="view hidden">
+  <div class="card" style="max-width:560px;margin:0 auto">
+    <h2>Student Login</h2>
+
+    <form id="loginForm" autocomplete="off">
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@example.com">
+      </div>
+      <div class="form-row">
+        <label for="password">Password</label>
+        <input id="password" type="password" minlength="6" required placeholder="At least 6 characters">
+      </div>
+
+      <div style="display:flex;gap:.5rem;align-items:center;justify-content:space-between;margin-bottom:.75rem">
+        <div class="small">Demo login only — use any email.</div>
+        <div><button type="submit">Sign in</button></div>
+      </div>
+
+      <div id="loginMessage" class="small muted"></div>
+    </form>
+  </div>
+</section>
+
+ <script>
+  // Simple SPA navigation
+  const links = document.querySelectorAll('[data-link]');
+  const views = document.querySelectorAll('.view');
+
+  function navigate(hash) {
+    views.forEach(v => v.classList.add('hidden'));
+    const target = document.querySelector(hash) || document.getElementById('home');
+    target.classList.remove('hidden');
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === hash));
+  }
+
+  links.forEach(a => a.addEventListener('click', e => {
+    e.preventDefault();
+    const href = a.getAttribute('href');
+    navigate(href);
+    history.pushState(null, '', href);
+  }));
+
+  window.addEventListener('popstate', () => navigate(location.hash || '#home'));
+
+  // LOGIN FORM — client-side only
+  const loginForm = document.getElementById('loginForm');
+  if (loginForm) {
+    loginForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+      const msg = document.getElementById('loginMessage');
+
+      if (!email || password.length < 6) {
+        msg.textContent = 'Please provide a valid email and a password with at least 6 characters.';
+        return;
+      }
+
+      msg.textContent = 'Signing in...';
+      setTimeout(() => {
+        msg.textContent = 'Signed in as ' + email + ' — (demo only)';
+        navigate('#profile');
+      }, 800);
+    });
+  }
+
+  // CONTACT FORM (optional)
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('contactName').value.trim();
+      const email = document.getElementById('contactEmail').value.trim();
+      const msg = document.getElementById('contactMsg').value.trim();
+      const status = document.getElementById('contactMsgStatus');
+      if (!name || !email || !msg) {
+        status.textContent = 'Please fill out all fields.';
+        return;
+      }
+      status.textContent = 'Message sent! (Demo only — not connected to email server)';
+      e.target.reset();
+    });
+  }
+
+  // Initialize correct view
+  if (!location.hash) location.hash = '#home';
+  navigate(location.hash || '#home');
+</script>
+
+</body>
+</html>
+

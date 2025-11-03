@@ -1,0 +1,233 @@
+    :root {
+      --bg: #0f1724;
+      --card: #0b1220;
+      --accent: #06b6d4;
+      --muted: #94a3b8;
+      --glass: rgba(255, 255, 255, 0.04)
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg, #071028 0%, #071a2f 60%);
+      color: #e6eef6;
+      line-height: 1.5
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 1.25rem;
+      backdrop-filter: blur(6px)
+    }
+
+    .brand {
+      display: flex;
+      gap: .80rem;
+      align-items: center
+    }
+
+    .logo {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--muted), #002c6da3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700
+    }
+
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 1rem
+    }
+
+    nav a.active {
+      color: #fff
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem
+    }
+
+    .card {
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+      border-radius: 12px;
+      padding: 1.25rem;
+      box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.03)
+    }
+
+    /* layout */
+    .grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1rem
+    }
+
+    .hero h1 {
+      margin: .25rem 0;
+      font-size: 1.5rem
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: .95rem
+    }
+
+    img.responsive {
+      width: 100%;
+      border-radius: 8px;
+      display: block
+    }
+
+    .video, .podcast {
+      margin-top: 1rem
+    }
+
+    .ref-list {
+      font-size: .9rem;
+      color: var(--muted);
+      margin-top: 1rem
+    }
+
+    /* profile */
+    .profile {
+      display: flex;
+      gap: 1rem;
+      align-items: center
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #0b1220, #0b1220);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem
+    }
+
+    /* login */
+    .form-row {
+      margin-bottom: .75rem
+    }
+
+    label {
+      display: block;
+      font-size: .85rem;
+      margin-bottom: .25rem;
+      color: var(--muted)
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: .6rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      background: transparent;
+      color: inherit
+    }
+
+    button {
+      background: var(--accent);
+      border: none;
+      padding: .65rem 1rem;
+      border-radius: 10px;
+      color: #022;
+      cursor: pointer;
+      font-weight: 600
+    }
+
+    .small {
+      font-size: .85rem;
+      color: var(--muted)
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem 0;
+      color: var(--muted)
+    }
+
+    /* responsiveness */
+    @media (max-width:900px) {
+      .grid {
+        grid-template-columns: 1fr
+      }
+
+      .brand .logo {
+        width: 40px;
+        height: 40px
+      }
+    }
+
+    /* floating hearts/confetti light effect for subtle flair */
+    .floaters {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    .floater {
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      opacity: .12;
+      filter: blur(1px);
+      background: var(--accent);
+      animation: drift 12s linear infinite
+    }
+
+    @keyframes drift {
+      0% {
+        transform: translateY(-10vh) translateX(0) scale(.7)
+      }
+
+      100% {
+        transform: translateY(110vh) translateX(30vw) scale(1.1)
+      }
+    }
+
+    /* small utilities */
+    .tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.03);
+      padding: .25rem .5rem;
+      border-radius: 999px;
+      font-size: .8rem;
+      color: var(--muted)
+    }
+
+    .refs a {
+      color: var(--muted);
+      text-decoration: none
+    }
+
+    .hidden {
+      display: none
+    }
+
+    /* nice code box */
+    pre {
+      background: var(--card);
+      padding: 1rem;
+      border-radius: 8px;
+      overflow: auto;
+      font-size: .9rem
+    }
